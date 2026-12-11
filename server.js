@@ -27,7 +27,7 @@ const EMAIL_RECIPIENTS = (process.env.EMAIL_RECIPIENTS || '').split(',').map(s =
 
 // Add your exact Framer URL here when you get it
 const ALLOWED_ORIGINS = (process.env.ALLOWED_ORIGINS
-  || 'https://delicate-people-037613.framer.app,https://webmailhecklist-488439.framer.app,http://localhost:3000')
+  || 'https://imaginative-areas-214992.framer.app,http://localhost:3000')
   .split(',').map(s => s.trim().replace(/\/+$/, '')).filter(Boolean);
 
 // Robust patterns to allow ANY Framer site (so you don't break if the URL changes)
